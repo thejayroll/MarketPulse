@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T20:06:25",
+  "timestamp": "2026-12-03T01:16:10",
   "market_wide_sentiment": {
     "label": "neutral",
     "confidence": 1.0
@@ -7,17 +7,24 @@
   "watchlist": [
     {
       "ticker": "RELIANCE.NS",
-      "sentiment": "neutral",
-      "confidence": 1.0,
+      "sentiment": "bullish",
+      "confidence": 0.26,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bullish (conf: 0.77)"
       ],
-      "news": [],
-      "history": [
+      "news": [
         {
-          "date": "2021-12-01",
-          "close": 1117.35
+          "title": "Jio Financial Services Share Price Highlights: Jio Financial Services Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jio-financial-services-share-price-live-02-dec-2026/liveblog/136358846.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for RELIANCE."
         },
+        {
+          "title": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
+          "url": "https://www.livemint.com/market/spacex-anthropic-mega-ipos-usher-in-rise-of-retail-investors-11796241562592.html",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for RELIANCE."
+        }
+      ],
+      "history": [
         {
           "date": "2021-12-02",
           "close": 1124.53
@@ -544,7 +551,7 @@
         },
         {
           "date": "2022-06-13",
-          "close": 1206.07
+          "close": 1206.08
         },
         {
           "date": "2022-06-14",
@@ -960,7 +967,7 @@
         },
         {
           "date": "2022-11-14",
-          "close": 1190.09
+          "close": 1190.08
         },
         {
           "date": "2022-11-15",
@@ -1788,7 +1795,7 @@
         },
         {
           "date": "2023-09-12",
-          "close": 1204.89
+          "close": 1204.9
         },
         {
           "date": "2023-09-13",
@@ -2348,7 +2355,7 @@
         },
         {
           "date": "2024-04-10",
-          "close": 1461.94
+          "close": 1461.95
         },
         {
           "date": "2024-04-12",
@@ -3576,7 +3583,7 @@
         },
         {
           "date": "2025-07-08",
-          "close": 1524.43
+          "close": 1524.44
         },
         {
           "date": "2025-07-09",
@@ -4953,6 +4960,10 @@
         {
           "date": "2026-11-30",
           "close": 1383.4
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1369.1
         }
       ],
       "pattern_dates": []
@@ -4966,10 +4977,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-01",
-          "close": 3097.53
-        },
         {
           "date": "2021-12-02",
           "close": 3153.89
@@ -5148,7 +5155,7 @@
         },
         {
           "date": "2022-02-03",
-          "close": 3317.02
+          "close": 3317.01
         },
         {
           "date": "2022-02-04",
@@ -5168,7 +5175,7 @@
         },
         {
           "date": "2022-02-10",
-          "close": 3269.97
+          "close": 3269.96
         },
         {
           "date": "2022-02-11",
@@ -5272,7 +5279,7 @@
         },
         {
           "date": "2022-03-22",
-          "close": 3209.77
+          "close": 3209.78
         },
         {
           "date": "2022-03-23",
@@ -5308,7 +5315,7 @@
         },
         {
           "date": "2022-04-04",
-          "close": 3269.97
+          "close": 3269.96
         },
         {
           "date": "2022-04-05",
@@ -5320,7 +5327,7 @@
         },
         {
           "date": "2022-04-07",
-          "close": 3195.2
+          "close": 3195.21
         },
         {
           "date": "2022-04-08",
@@ -5632,7 +5639,7 @@
         },
         {
           "date": "2022-07-29",
-          "close": 2890.59
+          "close": 2890.58
         },
         {
           "date": "2022-08-01",
@@ -5928,7 +5935,7 @@
         },
         {
           "date": "2022-11-18",
-          "close": 2934.53
+          "close": 2934.54
         },
         {
           "date": "2022-11-21",
@@ -6048,7 +6055,7 @@
         },
         {
           "date": "2022-12-30",
-          "close": 2858.4
+          "close": 2858.39
         },
         {
           "date": "2023-01-02",
@@ -6368,7 +6375,7 @@
         },
         {
           "date": "2023-05-02",
-          "close": 2889.89
+          "close": 2889.88
         },
         {
           "date": "2023-05-03",
@@ -6492,7 +6499,7 @@
         },
         {
           "date": "2023-06-14",
-          "close": 2918.29
+          "close": 2918.3
         },
         {
           "date": "2023-06-15",
@@ -6500,7 +6507,7 @@
         },
         {
           "date": "2023-06-16",
-          "close": 2871.13
+          "close": 2871.14
         },
         {
           "date": "2023-06-19",
@@ -6512,7 +6519,7 @@
         },
         {
           "date": "2023-06-21",
-          "close": 2946.47
+          "close": 2946.46
         },
         {
           "date": "2023-06-22",
@@ -6532,7 +6539,7 @@
         },
         {
           "date": "2023-06-28",
-          "close": 2907.8
+          "close": 2907.81
         },
         {
           "date": "2023-06-30",
@@ -6608,7 +6615,7 @@
         },
         {
           "date": "2023-07-26",
-          "close": 3072.09
+          "close": 3072.08
         },
         {
           "date": "2023-07-27",
@@ -6696,7 +6703,7 @@
         },
         {
           "date": "2023-08-28",
-          "close": 3060.52
+          "close": 3060.53
         },
         {
           "date": "2023-08-29",
@@ -6708,7 +6715,7 @@
         },
         {
           "date": "2023-08-31",
-          "close": 3043.52
+          "close": 3043.53
         },
         {
           "date": "2023-09-01",
@@ -7056,7 +7063,7 @@
         },
         {
           "date": "2024-01-09",
-          "close": 3354.2
+          "close": 3354.19
         },
         {
           "date": "2024-01-10",
@@ -7192,7 +7199,7 @@
         },
         {
           "date": "2024-02-28",
-          "close": 3770.3
+          "close": 3770.29
         },
         {
           "date": "2024-02-29",
@@ -7348,7 +7355,7 @@
         },
         {
           "date": "2024-04-30",
-          "close": 3497.24
+          "close": 3497.25
         },
         {
           "date": "2024-05-02",
@@ -7612,7 +7619,7 @@
         },
         {
           "date": "2024-08-06",
-          "close": 3854.81
+          "close": 3854.8
         },
         {
           "date": "2024-08-07",
@@ -7700,7 +7707,7 @@
         },
         {
           "date": "2024-09-06",
-          "close": 4118.7
+          "close": 4118.69
         },
         {
           "date": "2024-09-09",
@@ -7924,7 +7931,7 @@
         },
         {
           "date": "2024-11-28",
-          "close": 3932.49
+          "close": 3932.48
         },
         {
           "date": "2024-11-29",
@@ -8124,7 +8131,7 @@
         },
         {
           "date": "2025-02-06",
-          "close": 3851.87
+          "close": 3851.86
         },
         {
           "date": "2025-02-07",
@@ -8200,7 +8207,7 @@
         },
         {
           "date": "2025-03-06",
-          "close": 3397.92
+          "close": 3397.93
         },
         {
           "date": "2025-03-07",
@@ -8320,7 +8327,7 @@
         },
         {
           "date": "2025-04-24",
-          "close": 3209.23
+          "close": 3209.24
         },
         {
           "date": "2025-04-25",
@@ -8400,7 +8407,7 @@
         },
         {
           "date": "2025-05-23",
-          "close": 3315.85
+          "close": 3315.84
         },
         {
           "date": "2025-05-26",
@@ -8564,7 +8571,7 @@
         },
         {
           "date": "2025-07-21",
-          "close": 3016.29
+          "close": 3016.28
         },
         {
           "date": "2025-07-22",
@@ -8848,7 +8855,7 @@
         },
         {
           "date": "2025-11-03",
-          "close": 2891.98
+          "close": 2891.99
         },
         {
           "date": "2025-11-04",
@@ -8944,7 +8951,7 @@
         },
         {
           "date": "2025-12-08",
-          "close": 3102.59
+          "close": 3102.6
         },
         {
           "date": "2025-12-09",
@@ -9905,6 +9912,10 @@
         {
           "date": "2026-11-30",
           "close": 2600.2
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2625.1
         }
       ],
       "pattern_dates": []
@@ -9916,12 +9927,14 @@
       "top_signals": [
         "No significant technical or sentiment signals."
       ],
-      "news": [],
-      "history": [
+      "news": [
         {
-          "date": "2021-12-01",
-          "close": 1473.12
-        },
+          "title": "Infosys Share Price Highlights: Infosys Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-share-price-today-live-updates-02-dec-2026/liveblog/136358841.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for INFY."
+        }
+      ],
+      "history": [
         {
           "date": "2021-12-02",
           "close": 1501.77
@@ -9968,7 +9981,7 @@
         },
         {
           "date": "2021-12-17",
-          "close": 1564.13
+          "close": 1564.14
         },
         {
           "date": "2021-12-20",
@@ -10024,7 +10037,7 @@
         },
         {
           "date": "2022-01-06",
-          "close": 1561.52
+          "close": 1561.51
         },
         {
           "date": "2022-01-07",
@@ -10092,7 +10105,7 @@
         },
         {
           "date": "2022-02-01",
-          "close": 1522.22
+          "close": 1522.21
         },
         {
           "date": "2022-02-02",
@@ -10672,7 +10685,7 @@
         },
         {
           "date": "2022-09-02",
-          "close": 1261.37
+          "close": 1261.36
         },
         {
           "date": "2022-09-05",
@@ -11396,7 +11409,7 @@
         },
         {
           "date": "2023-05-29",
-          "close": 1153.51
+          "close": 1153.52
         },
         {
           "date": "2023-05-30",
@@ -12160,7 +12173,7 @@
         },
         {
           "date": "2024-03-05",
-          "close": 1447.31
+          "close": 1447.3
         },
         {
           "date": "2024-03-06",
@@ -12460,7 +12473,7 @@
         },
         {
           "date": "2024-06-28",
-          "close": 1439.73
+          "close": 1439.74
         },
         {
           "date": "2024-07-01",
@@ -12960,7 +12973,7 @@
         },
         {
           "date": "2024-12-30",
-          "close": 1771.43
+          "close": 1771.42
         },
         {
           "date": "2024-12-31",
@@ -14857,35 +14870,39 @@
         {
           "date": "2026-11-30",
           "close": 1184.4
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1176.7
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "HDFCBANK.NS",
-      "sentiment": "bullish",
-      "confidence": 0.23,
+      "sentiment": "neutral",
+      "confidence": 0.99,
       "top_signals": [
-        "RSI is bearish (73.6)",
-        "News Sentiment is bullish (conf: 0.79)"
+        "RSI is bearish (71.1)"
       ],
       "news": [
         {
-          "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for HDFCBANK."
+          "title": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-live-02-dec-2026/liveblog/136358872.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
         },
         {
-          "title": "Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks",
-          "url": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html",
-          "inference": "Favorable macroeconomic conditions or regulatory updates present a supportive backdrop for HDFCBANK's price action."
+          "title": "HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-updates-02-dec-2026/liveblog/136363142.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
+        },
+        {
+          "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-live-updates-02-dec-2026/liveblog/136358878.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-01",
-          "close": 704.02
-        },
         {
           "date": "2021-12-02",
           "close": 713.9
@@ -15996,7 +16013,7 @@
         },
         {
           "date": "2023-01-11",
-          "close": 753.04
+          "close": 753.03
         },
         {
           "date": "2023-01-12",
@@ -16468,7 +16485,7 @@
         },
         {
           "date": "2023-07-06",
-          "close": 801.94
+          "close": 801.93
         },
         {
           "date": "2023-07-07",
@@ -19821,36 +19838,39 @@
         {
           "date": "2026-11-30",
           "close": 874.3
+        },
+        {
+          "date": "2026-12-01",
+          "close": 868.05
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "ICICIBANK.NS",
-      "sentiment": "bullish",
-      "confidence": 0.39,
+      "sentiment": "neutral",
+      "confidence": 1.0,
       "top_signals": [
-        "RSI is bearish (70.5)",
-        "Chart Pattern: breakout resistance",
-        "News Sentiment is bullish (conf: 0.79)"
+        "No significant technical or sentiment signals."
       ],
       "news": [
         {
-          "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for ICICIBANK."
+          "title": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-live-02-dec-2026/liveblog/136358872.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
         },
         {
-          "title": "Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks",
-          "url": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html",
-          "inference": "Favorable macroeconomic conditions or regulatory updates present a supportive backdrop for ICICIBANK's price action."
+          "title": "HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-updates-02-dec-2026/liveblog/136363142.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
+        },
+        {
+          "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-live-updates-02-dec-2026/liveblog/136358878.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-01",
-          "close": 699.98
-        },
         {
           "date": "2021-12-02",
           "close": 694.88
@@ -22353,7 +22373,7 @@
         },
         {
           "date": "2024-06-14",
-          "close": 1078.72
+          "close": 1078.73
         },
         {
           "date": "2024-06-18",
@@ -24786,25 +24806,23 @@
         {
           "date": "2026-11-30",
           "close": 1685.1
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1646.0
         }
       ],
-      "pattern_dates": [
-        "2026-11-30"
-      ]
+      "pattern_dates": []
     },
     {
       "ticker": "BHARTIARTL.NS",
       "sentiment": "neutral",
-      "confidence": 0.87,
+      "confidence": 1.0,
       "top_signals": [
-        "Chart Pattern: ascending triangle"
+        "No significant technical or sentiment signals."
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-01",
-          "close": 697.12
-        },
         {
           "date": "2021-12-02",
           "close": 707.07
@@ -26103,7 +26121,7 @@
         },
         {
           "date": "2023-03-21",
-          "close": 733.86
+          "close": 733.87
         },
         {
           "date": "2023-03-22",
@@ -27195,7 +27213,7 @@
         },
         {
           "date": "2024-05-06",
-          "close": 1249.98
+          "close": 1249.97
         },
         {
           "date": "2024-05-07",
@@ -28211,7 +28229,7 @@
         },
         {
           "date": "2025-05-15",
-          "close": 1828.71
+          "close": 1828.7
         },
         {
           "date": "2025-05-16",
@@ -29740,42 +29758,39 @@
         {
           "date": "2026-11-30",
           "close": 2146.3
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2097.4
         }
       ],
-      "pattern_dates": [
-        "2026-11-06",
-        "2026-11-16",
-        "2026-11-23",
-        "2026-10-13",
-        "2026-10-23",
-        "2026-11-09"
-      ]
+      "pattern_dates": []
     },
     {
       "ticker": "SBIN.NS",
-      "sentiment": "bullish",
-      "confidence": 0.25,
+      "sentiment": "neutral",
+      "confidence": 1.0,
       "top_signals": [
-        "RSI is bearish (72.1)",
-        "News Sentiment is bullish (conf: 0.79)"
+        "No significant technical or sentiment signals."
       ],
       "news": [
         {
-          "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for SBIN."
+          "title": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-live-02-dec-2026/liveblog/136358872.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
         },
         {
-          "title": "Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks",
-          "url": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html",
-          "inference": "Favorable macroeconomic conditions or regulatory updates present a supportive backdrop for SBIN's price action."
+          "title": "HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-updates-02-dec-2026/liveblog/136363142.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
+        },
+        {
+          "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-live-updates-02-dec-2026/liveblog/136358878.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-01",
-          "close": 434.78
-        },
         {
           "date": "2021-12-02",
           "close": 436.33
@@ -32130,7 +32145,7 @@
         },
         {
           "date": "2024-04-22",
-          "close": 725.56
+          "close": 725.55
         },
         {
           "date": "2024-04-23",
@@ -34711,6 +34726,10 @@
         {
           "date": "2026-11-30",
           "close": 1164.5
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1135.7
         }
       ],
       "pattern_dates": []
@@ -34718,16 +34737,12 @@
     {
       "ticker": "ITC.NS",
       "sentiment": "neutral",
-      "confidence": 0.98,
+      "confidence": 1.0,
       "top_signals": [
-        "RSI is bearish (73.8)"
+        "RSI is bearish (70.4)"
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-01",
-          "close": 174.72
-        },
         {
           "date": "2021-12-02",
           "close": 177.52
@@ -39663,6 +39678,10 @@
         {
           "date": "2026-11-30",
           "close": 310.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 308.25
         }
       ],
       "pattern_dates": []
@@ -39670,16 +39689,12 @@
     {
       "ticker": "HINDUNILVR.NS",
       "sentiment": "neutral",
-      "confidence": 1.0,
+      "confidence": 0.99,
       "top_signals": [
-        "High trading volume anomaly detected (>2x avg)"
+        "RSI is bearish (72.1)"
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-01",
-          "close": 2142.96
-        },
         {
           "date": "2021-12-02",
           "close": 2178.1
@@ -39698,7 +39713,7 @@
         },
         {
           "date": "2021-12-08",
-          "close": 2139.08
+          "close": 2139.07
         },
         {
           "date": "2021-12-09",
@@ -39742,7 +39757,7 @@
         },
         {
           "date": "2021-12-23",
-          "close": 2102.57
+          "close": 2102.56
         },
         {
           "date": "2021-12-24",
@@ -40050,7 +40065,7 @@
         },
         {
           "date": "2022-04-18",
-          "close": 1990.16
+          "close": 1990.15
         },
         {
           "date": "2022-04-19",
@@ -40194,7 +40209,7 @@
         },
         {
           "date": "2022-06-08",
-          "close": 2007.88
+          "close": 2007.89
         },
         {
           "date": "2022-06-09",
@@ -40906,7 +40921,7 @@
         },
         {
           "date": "2023-02-22",
-          "close": 2314.86
+          "close": 2314.87
         },
         {
           "date": "2023-02-23",
@@ -42342,7 +42357,7 @@
         },
         {
           "date": "2024-08-13",
-          "close": 2609.21
+          "close": 2609.22
         },
         {
           "date": "2024-08-14",
@@ -42702,7 +42717,7 @@
         },
         {
           "date": "2024-12-23",
-          "close": 2252.03
+          "close": 2252.02
         },
         {
           "date": "2024-12-24",
@@ -43442,7 +43457,7 @@
         },
         {
           "date": "2025-09-19",
-          "close": 2490.44
+          "close": 2490.45
         },
         {
           "date": "2025-09-22",
@@ -44615,6 +44630,10 @@
         {
           "date": "2026-11-30",
           "close": 2146.7
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2176.0
         }
       ],
       "pattern_dates": []
