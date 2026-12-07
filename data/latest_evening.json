@@ -1,29 +1,19 @@
 {
-  "timestamp": "2026-12-04T19:21:39",
+  "timestamp": "2026-12-07T23:58:33",
   "market_wide_sentiment": {
-    "label": "neutral",
-    "confidence": 1.0
+    "label": "bullish",
+    "confidence": 0.82
   },
   "watchlist": [
     {
       "ticker": "RELIANCE.NS",
-      "sentiment": "bullish",
-      "confidence": 0.31,
+      "sentiment": "neutral",
+      "confidence": 1.0,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.93)"
+        "No significant technical or sentiment signals."
       ],
-      "news": [
-        {
-          "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for RELIANCE."
-        }
-      ],
+      "news": [],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 1070.06
-        },
         {
           "date": "2021-12-07",
           "close": 1078.78
@@ -622,7 +612,7 @@
         },
         {
           "date": "2022-07-12",
-          "close": 1096.26
+          "close": 1096.27
         },
         {
           "date": "2022-07-13",
@@ -794,7 +784,7 @@
         },
         {
           "date": "2022-09-14",
-          "close": 1176.13
+          "close": 1176.14
         },
         {
           "date": "2022-09-15",
@@ -954,7 +944,7 @@
         },
         {
           "date": "2022-11-14",
-          "close": 1190.09
+          "close": 1190.08
         },
         {
           "date": "2022-11-15",
@@ -1282,7 +1272,7 @@
         },
         {
           "date": "2023-03-10",
-          "close": 1055.43
+          "close": 1055.42
         },
         {
           "date": "2023-03-13",
@@ -1782,7 +1772,7 @@
         },
         {
           "date": "2023-09-12",
-          "close": 1204.89
+          "close": 1204.9
         },
         {
           "date": "2023-09-13",
@@ -3570,7 +3560,7 @@
         },
         {
           "date": "2025-07-08",
-          "close": 1524.43
+          "close": 1524.44
         },
         {
           "date": "2025-07-09",
@@ -4959,6 +4949,10 @@
         {
           "date": "2026-12-03",
           "close": 1335.7
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1341.6
         }
       ],
       "pattern_dates": []
@@ -4968,20 +4962,16 @@
       "sentiment": "bullish",
       "confidence": 0.3,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.91)"
+        "News Sentiment is bullish (conf: 0.92)"
       ],
       "news": [
         {
-          "title": "RBI repo rate hike: TCS, Wipro, HCL Tech to TechM \u2014 IT stocks rise up to 4%; which one to buy? Target prices, stop-loss",
-          "url": "https://www.livemint.com/market/stock-market-news/rbi-repo-rate-hike-tcs-wipro-hcl-tech-to-wipro-it-stocks-rise-up-to-4-which-one-to-buy-target-prices-stoploss-11796366666225.html",
-          "inference": "Stronger financial performance or positive earnings news is likely to support buying momentum and investor trust in TCS."
+          "title": "Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for TCS."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 3061.68
-        },
         {
           "date": "2021-12-07",
           "close": 3103.33
@@ -5056,7 +5046,7 @@
         },
         {
           "date": "2021-12-31",
-          "close": 3236.53
+          "close": 3236.52
         },
         {
           "date": "2022-01-03",
@@ -5472,7 +5462,7 @@
         },
         {
           "date": "2022-06-03",
-          "close": 3003.68
+          "close": 3003.69
         },
         {
           "date": "2022-06-06",
@@ -5672,7 +5662,7 @@
         },
         {
           "date": "2022-08-16",
-          "close": 2970.08
+          "close": 2970.07
         },
         {
           "date": "2022-08-17",
@@ -5724,7 +5714,7 @@
         },
         {
           "date": "2022-09-05",
-          "close": 2743.08
+          "close": 2743.07
         },
         {
           "date": "2022-09-06",
@@ -5752,7 +5742,7 @@
         },
         {
           "date": "2022-09-14",
-          "close": 2731.7
+          "close": 2731.69
         },
         {
           "date": "2022-09-15",
@@ -5928,7 +5918,7 @@
         },
         {
           "date": "2022-11-18",
-          "close": 2934.53
+          "close": 2934.54
         },
         {
           "date": "2022-11-21",
@@ -6120,7 +6110,7 @@
         },
         {
           "date": "2023-01-25",
-          "close": 3078.71
+          "close": 3078.7
         },
         {
           "date": "2023-01-27",
@@ -6340,7 +6330,7 @@
         },
         {
           "date": "2023-04-20",
-          "close": 2787.01
+          "close": 2787.02
         },
         {
           "date": "2023-04-21",
@@ -6468,7 +6458,7 @@
         },
         {
           "date": "2023-06-06",
-          "close": 2901.47
+          "close": 2901.46
         },
         {
           "date": "2023-06-07",
@@ -6972,7 +6962,7 @@
         },
         {
           "date": "2023-12-08",
-          "close": 3296.75
+          "close": 3296.74
         },
         {
           "date": "2023-12-11",
@@ -7184,7 +7174,7 @@
         },
         {
           "date": "2024-02-26",
-          "close": 3662.38
+          "close": 3662.37
         },
         {
           "date": "2024-02-27",
@@ -7236,7 +7226,7 @@
         },
         {
           "date": "2024-03-15",
-          "close": 3862.11
+          "close": 3862.1
         },
         {
           "date": "2024-03-18",
@@ -7304,7 +7294,7 @@
         },
         {
           "date": "2024-04-12",
-          "close": 3662.7
+          "close": 3662.69
         },
         {
           "date": "2024-04-15",
@@ -7320,11 +7310,11 @@
         },
         {
           "date": "2024-04-19",
-          "close": 3502.33
+          "close": 3502.32
         },
         {
           "date": "2024-04-22",
-          "close": 3537.48
+          "close": 3537.47
         },
         {
           "date": "2024-04-23",
@@ -7352,7 +7342,7 @@
         },
         {
           "date": "2024-05-02",
-          "close": 3536.29
+          "close": 3536.28
         },
         {
           "date": "2024-05-03",
@@ -7396,7 +7386,7 @@
         },
         {
           "date": "2024-05-17",
-          "close": 3535.07
+          "close": 3535.06
         },
         {
           "date": "2024-05-21",
@@ -7924,11 +7914,11 @@
         },
         {
           "date": "2024-11-28",
-          "close": 3932.48
+          "close": 3932.49
         },
         {
           "date": "2024-11-29",
-          "close": 3956.53
+          "close": 3956.52
         },
         {
           "date": "2024-12-02",
@@ -8048,7 +8038,7 @@
         },
         {
           "date": "2025-01-13",
-          "close": 3975.28
+          "close": 3975.29
         },
         {
           "date": "2025-01-14",
@@ -8200,7 +8190,7 @@
         },
         {
           "date": "2025-03-06",
-          "close": 3397.93
+          "close": 3397.92
         },
         {
           "date": "2025-03-07",
@@ -8320,7 +8310,7 @@
         },
         {
           "date": "2025-04-24",
-          "close": 3209.24
+          "close": 3209.23
         },
         {
           "date": "2025-04-25",
@@ -8344,7 +8334,7 @@
         },
         {
           "date": "2025-05-05",
-          "close": 3258.95
+          "close": 3258.96
         },
         {
           "date": "2025-05-06",
@@ -8352,7 +8342,7 @@
         },
         {
           "date": "2025-05-07",
-          "close": 3250.27
+          "close": 3250.28
         },
         {
           "date": "2025-05-08",
@@ -8564,7 +8554,7 @@
         },
         {
           "date": "2025-07-21",
-          "close": 3016.28
+          "close": 3016.29
         },
         {
           "date": "2025-07-22",
@@ -9917,6 +9907,10 @@
         {
           "date": "2026-12-03",
           "close": 2500.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2546.0
         }
       ],
       "pattern_dates": []
@@ -9924,16 +9918,18 @@
     {
       "ticker": "INFY.NS",
       "sentiment": "neutral",
-      "confidence": 1.0,
+      "confidence": 0.9,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "Chart Pattern: ascending triangle"
       ],
-      "news": [],
-      "history": [
+      "news": [
         {
-          "date": "2021-12-06",
-          "close": 1456.29
-        },
+          "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Do you own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+          "inference": "Mixed financial results are likely to keep INFY consolidating within a range as investors assess the full numbers."
+        }
+      ],
+      "history": [
         {
           "date": "2021-12-07",
           "close": 1470.33
@@ -10024,7 +10020,7 @@
         },
         {
           "date": "2022-01-06",
-          "close": 1561.52
+          "close": 1561.51
         },
         {
           "date": "2022-01-07",
@@ -10184,7 +10180,7 @@
         },
         {
           "date": "2022-03-07",
-          "close": 1494.56
+          "close": 1494.55
         },
         {
           "date": "2022-03-08",
@@ -11256,7 +11252,7 @@
         },
         {
           "date": "2023-04-05",
-          "close": 1249.3
+          "close": 1249.31
         },
         {
           "date": "2023-04-06",
@@ -14869,39 +14865,30 @@
         {
           "date": "2026-12-03",
           "close": 1151.8
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1171.3
         }
       ],
-      "pattern_dates": []
+      "pattern_dates": [
+        "2026-10-23",
+        "2026-11-06",
+        "2026-11-30",
+        "2026-10-23",
+        "2026-11-04",
+        "2026-11-19"
+      ]
     },
     {
       "ticker": "HDFCBANK.NS",
-      "sentiment": "bullish",
-      "confidence": 0.28,
+      "sentiment": "neutral",
+      "confidence": 1.0,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.84)"
+        "No significant technical or sentiment signals."
       ],
-      "news": [
-        {
-          "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-updates-04-dec-2026/liveblog/136440439.cms",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
-        },
-        {
-          "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for HDFCBANK."
-        },
-        {
-          "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
-          "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
-          "inference": "Regulatory concerns or legal uncertainties are likely to create near-term resistance and downside risk for HDFCBANK."
-        }
-      ],
+      "news": [],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 703.63
-        },
         {
           "date": "2021-12-07",
           "close": 713.87
@@ -17316,7 +17303,7 @@
         },
         {
           "date": "2024-05-17",
-          "close": 710.53
+          "close": 710.54
         },
         {
           "date": "2024-05-21",
@@ -19837,39 +19824,23 @@
         {
           "date": "2026-12-03",
           "close": 862.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 862.1
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "ICICIBANK.NS",
-      "sentiment": "bullish",
-      "confidence": 0.28,
+      "sentiment": "neutral",
+      "confidence": 1.0,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.84)"
+        "No significant technical or sentiment signals."
       ],
-      "news": [
-        {
-          "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-updates-04-dec-2026/liveblog/136440439.cms",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
-        },
-        {
-          "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for ICICIBANK."
-        },
-        {
-          "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
-          "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
-          "inference": "Regulatory concerns or legal uncertainties are likely to create near-term resistance and downside risk for ICICIBANK."
-        }
-      ],
+      "news": [],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 682.52
-        },
         {
           "date": "2021-12-07",
           "close": 706.67
@@ -20788,7 +20759,7 @@
         },
         {
           "date": "2022-11-09",
-          "close": 881.08
+          "close": 881.07
         },
         {
           "date": "2022-11-10",
@@ -22068,7 +22039,7 @@
         },
         {
           "date": "2024-02-23",
-          "close": 1035.46
+          "close": 1035.45
         },
         {
           "date": "2024-02-26",
@@ -24805,6 +24776,10 @@
         {
           "date": "2026-12-03",
           "close": 1643.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1663.0
         }
       ],
       "pattern_dates": []
@@ -24818,10 +24793,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 673.33
-        },
         {
           "date": "2021-12-07",
           "close": 674.54
@@ -25192,7 +25163,7 @@
         },
         {
           "date": "2022-04-21",
-          "close": 710.16
+          "close": 710.15
         },
         {
           "date": "2022-04-22",
@@ -26108,7 +26079,7 @@
         },
         {
           "date": "2023-03-21",
-          "close": 733.87
+          "close": 733.86
         },
         {
           "date": "2023-03-22",
@@ -27200,7 +27171,7 @@
         },
         {
           "date": "2024-05-06",
-          "close": 1249.97
+          "close": 1249.98
         },
         {
           "date": "2024-05-07",
@@ -29757,39 +29728,23 @@
         {
           "date": "2026-12-03",
           "close": 2053.9
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2049.0
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "SBIN.NS",
-      "sentiment": "bullish",
-      "confidence": 0.28,
+      "sentiment": "neutral",
+      "confidence": 1.0,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.84)"
+        "No significant technical or sentiment signals."
       ],
-      "news": [
-        {
-          "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-updates-04-dec-2026/liveblog/136440439.cms",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
-        },
-        {
-          "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for SBIN."
-        },
-        {
-          "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
-          "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
-          "inference": "Regulatory concerns or legal uncertainties are likely to create near-term resistance and downside risk for SBIN."
-        }
-      ],
+      "news": [],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 425.63
-        },
         {
           "date": "2021-12-07",
           "close": 436.06
@@ -30076,7 +30031,7 @@
         },
         {
           "date": "2022-03-21",
-          "close": 448.77
+          "close": 448.78
         },
         {
           "date": "2022-03-22",
@@ -30568,7 +30523,7 @@
         },
         {
           "date": "2022-09-16",
-          "close": 521.93
+          "close": 521.92
         },
         {
           "date": "2022-09-19",
@@ -31160,7 +31115,7 @@
         },
         {
           "date": "2023-04-25",
-          "close": 521.93
+          "close": 521.92
         },
         {
           "date": "2023-04-26",
@@ -34725,6 +34680,10 @@
         {
           "date": "2026-12-03",
           "close": 1116.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1126.9
         }
       ],
       "pattern_dates": []
@@ -34738,10 +34697,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 171.57
-        },
         {
           "date": "2021-12-07",
           "close": 173.74
@@ -39677,6 +39632,10 @@
         {
           "date": "2026-12-03",
           "close": 299.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 302.15
         }
       ],
       "pattern_dates": []
@@ -39684,29 +39643,20 @@
     {
       "ticker": "HINDUNILVR.NS",
       "sentiment": "neutral",
-      "confidence": 1.0,
+      "confidence": 0.91,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "RSI is bearish (72.0)",
+        "Chart Pattern: breakout resistance"
       ],
-      "news": [
-        {
-          "title": "HUL Share Price Highlights: HUL Stock Price History",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-live-updates-04-dec-2026/liveblog/136440432.cms",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HINDUNILVR."
-        }
-      ],
+      "news": [],
       "history": [
-        {
-          "date": "2021-12-06",
-          "close": 2107.91
-        },
         {
           "date": "2021-12-07",
           "close": 2121.71
         },
         {
           "date": "2021-12-08",
-          "close": 2139.08
+          "close": 2139.07
         },
         {
           "date": "2021-12-09",
@@ -40058,7 +40008,7 @@
         },
         {
           "date": "2022-04-18",
-          "close": 1990.16
+          "close": 1990.15
         },
         {
           "date": "2022-04-19",
@@ -40546,7 +40496,7 @@
         },
         {
           "date": "2022-10-12",
-          "close": 2389.14
+          "close": 2389.15
         },
         {
           "date": "2022-10-13",
@@ -40786,7 +40736,7 @@
         },
         {
           "date": "2023-01-06",
-          "close": 2391.35
+          "close": 2391.34
         },
         {
           "date": "2023-01-09",
@@ -40906,7 +40856,7 @@
         },
         {
           "date": "2023-02-20",
-          "close": 2331.01
+          "close": 2331.02
         },
         {
           "date": "2023-02-21",
@@ -40986,7 +40936,7 @@
         },
         {
           "date": "2023-03-21",
-          "close": 2285.67
+          "close": 2285.68
         },
         {
           "date": "2023-03-22",
@@ -41062,7 +41012,7 @@
         },
         {
           "date": "2023-04-21",
-          "close": 2318.48
+          "close": 2318.49
         },
         {
           "date": "2023-04-24",
@@ -41366,7 +41316,7 @@
         },
         {
           "date": "2023-08-09",
-          "close": 2388.19
+          "close": 2388.18
         },
         {
           "date": "2023-08-10",
@@ -41410,7 +41360,7 @@
         },
         {
           "date": "2023-08-25",
-          "close": 2398.81
+          "close": 2398.8
         },
         {
           "date": "2023-08-28",
@@ -41514,7 +41464,7 @@
         },
         {
           "date": "2023-10-04",
-          "close": 2346.68
+          "close": 2346.69
         },
         {
           "date": "2023-10-05",
@@ -41582,7 +41532,7 @@
         },
         {
           "date": "2023-10-30",
-          "close": 2319.6
+          "close": 2319.59
         },
         {
           "date": "2023-10-31",
@@ -42518,7 +42468,7 @@
         },
         {
           "date": "2024-10-14",
-          "close": 2654.61
+          "close": 2654.62
         },
         {
           "date": "2024-10-15",
@@ -42614,7 +42564,7 @@
         },
         {
           "date": "2024-11-18",
-          "close": 2332.9
+          "close": 2332.91
         },
         {
           "date": "2024-11-19",
@@ -44635,55 +44585,61 @@
         {
           "date": "2026-12-03",
           "close": 2167.4
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2207.0
         }
       ],
-      "pattern_dates": []
+      "pattern_dates": [
+        "2026-12-04"
+      ]
     }
   ],
   "top_gainers": [
     {
+      "ticker": "TCS.NS",
+      "change": "+1.84%"
+    },
+    {
       "ticker": "HINDUNILVR.NS",
-      "change": "+0.80%"
-    },
-    {
-      "ticker": "HDFCBANK.NS",
-      "change": "+0.45%"
-    },
-    {
-      "ticker": "BHARTIARTL.NS",
-      "change": "+0.19%"
+      "change": "+1.83%"
     },
     {
       "ticker": "INFY.NS",
-      "change": "-0.36%"
+      "change": "+1.69%"
     },
     {
       "ticker": "ICICIBANK.NS",
-      "change": "-0.42%"
+      "change": "+1.22%"
+    },
+    {
+      "ticker": "ITC.NS",
+      "change": "+1.05%"
     }
   ],
   "top_losers": [
     {
-      "ticker": "SBIN.NS",
-      "change": "-1.54%"
+      "ticker": "BHARTIARTL.NS",
+      "change": "-0.24%"
     },
     {
-      "ticker": "ITC.NS",
-      "change": "-1.48%"
+      "ticker": "HDFCBANK.NS",
+      "change": "+0.01%"
     },
     {
       "ticker": "RELIANCE.NS",
-      "change": "-0.99%"
+      "change": "+0.44%"
     },
     {
-      "ticker": "TCS.NS",
-      "change": "-0.88%"
+      "ticker": "SBIN.NS",
+      "change": "+0.98%"
     },
     {
-      "ticker": "ICICIBANK.NS",
-      "change": "-0.42%"
+      "ticker": "ITC.NS",
+      "change": "+1.05%"
     }
   ],
-  "accuracy_note": "Yesterday's morning call accuracy was 45.9% based on 37 tracked signals.",
-  "market_close_summary": "The Indian equity market consolidated flat today, with the benchmark Nifty 50 closing at 25,648.50 (-0.08%). Stock movements within our watchlist were led by **HINDUNILVR** which climbed **+0.80%**, while **SBIN** witnessed profit booking, shedding **-1.54%**. \n\n### \ud83d\udcf0 Corporate News & Deals Flow:\n- \ud83d\udfe2 **Supportive flows:** Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO\n- \ud83d\udfe2 **Sector sentiment:** RBI repo rate hike: TCS, Wipro, HCL Tech to TechM \u2014 IT stocks rise up to 4%; which one to buy? Target prices, stop-loss\n\n### \ud83d\udcca Technical Breakouts & Chart Movements:\n- Watchlist indicators stayed within averages, indicating consolidation and standard deviation support."
+  "accuracy_note": "No previous trading day predictions evaluated yet.",
+  "market_close_summary": "The Indian equity market consolidated flat today, with the benchmark Nifty 50 closing at 25,698.90 (+0.20%). Stock movements within our watchlist were led by **TCS** which climbed **+1.84%**, while **BHARTIARTL** witnessed profit booking, shedding **-0.24%**. \n\n### \ud83d\udcf0 Corporate News & Deals Flow:\n- \ud83d\udfe2 **Supportive flows:** Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%\n\n### \ud83d\udcca Technical Breakouts & Chart Movements:\n- \ud83d\udcc9 **Bearish breakdowns:** INFY (Chart Pattern: ascending triangle), HINDUNILVR (Chart Pattern: breakout resistance)\n"
 }
