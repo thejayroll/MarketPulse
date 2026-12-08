@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-07T23:58:33",
+  "timestamp": "2026-12-08T22:01:14",
   "market_wide_sentiment": {
-    "label": "bullish",
-    "confidence": 0.82
+    "label": "neutral",
+    "confidence": 1.0
   },
   "watchlist": [
     {
@@ -14,10 +14,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-07",
-          "close": 1078.78
-        },
         {
           "date": "2021-12-08",
           "close": 1095.2
@@ -344,7 +340,7 @@
         },
         {
           "date": "2022-04-05",
-          "close": 1189.39
+          "close": 1189.38
         },
         {
           "date": "2022-04-06",
@@ -784,7 +780,7 @@
         },
         {
           "date": "2022-09-14",
-          "close": 1176.14
+          "close": 1176.13
         },
         {
           "date": "2022-09-15",
@@ -944,7 +940,7 @@
         },
         {
           "date": "2022-11-14",
-          "close": 1190.08
+          "close": 1190.09
         },
         {
           "date": "2022-11-15",
@@ -1772,7 +1768,7 @@
         },
         {
           "date": "2023-09-12",
-          "close": 1204.9
+          "close": 1204.89
         },
         {
           "date": "2023-09-13",
@@ -4953,29 +4949,23 @@
         {
           "date": "2026-12-04",
           "close": 1341.6
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1339.0
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "TCS.NS",
-      "sentiment": "bullish",
-      "confidence": 0.3,
+      "sentiment": "neutral",
+      "confidence": 0.89,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.92)"
+        "Chart Pattern: breakout resistance"
       ],
-      "news": [
-        {
-          "title": "Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for TCS."
-        }
-      ],
+      "news": [],
       "history": [
-        {
-          "date": "2021-12-07",
-          "close": 3103.33
-        },
         {
           "date": "2021-12-08",
           "close": 3140.04
@@ -5294,7 +5284,7 @@
         },
         {
           "date": "2022-04-01",
-          "close": 3259.9
+          "close": 3259.91
         },
         {
           "date": "2022-04-04",
@@ -5310,7 +5300,7 @@
         },
         {
           "date": "2022-04-07",
-          "close": 3195.21
+          "close": 3195.2
         },
         {
           "date": "2022-04-08",
@@ -5610,7 +5600,7 @@
         },
         {
           "date": "2022-07-26",
-          "close": 2727.76
+          "close": 2727.75
         },
         {
           "date": "2022-07-27",
@@ -5754,7 +5744,7 @@
         },
         {
           "date": "2022-09-19",
-          "close": 2651.51
+          "close": 2651.5
         },
         {
           "date": "2022-09-20",
@@ -5822,7 +5812,7 @@
         },
         {
           "date": "2022-10-13",
-          "close": 2716.72
+          "close": 2716.73
         },
         {
           "date": "2022-10-14",
@@ -5918,7 +5908,7 @@
         },
         {
           "date": "2022-11-18",
-          "close": 2934.54
+          "close": 2934.53
         },
         {
           "date": "2022-11-21",
@@ -6330,7 +6320,7 @@
         },
         {
           "date": "2023-04-20",
-          "close": 2787.02
+          "close": 2787.01
         },
         {
           "date": "2023-04-21",
@@ -6458,7 +6448,7 @@
         },
         {
           "date": "2023-06-06",
-          "close": 2901.46
+          "close": 2901.47
         },
         {
           "date": "2023-06-07",
@@ -6542,7 +6532,7 @@
         },
         {
           "date": "2023-07-06",
-          "close": 3004.97
+          "close": 3004.98
         },
         {
           "date": "2023-07-07",
@@ -6926,7 +6916,7 @@
         },
         {
           "date": "2023-11-24",
-          "close": 3142.57
+          "close": 3142.58
         },
         {
           "date": "2023-11-28",
@@ -7174,7 +7164,7 @@
         },
         {
           "date": "2024-02-26",
-          "close": 3662.37
+          "close": 3662.38
         },
         {
           "date": "2024-02-27",
@@ -7294,7 +7284,7 @@
         },
         {
           "date": "2024-04-12",
-          "close": 3662.69
+          "close": 3662.7
         },
         {
           "date": "2024-04-15",
@@ -7310,7 +7300,7 @@
         },
         {
           "date": "2024-04-19",
-          "close": 3502.32
+          "close": 3502.33
         },
         {
           "date": "2024-04-22",
@@ -7338,11 +7328,11 @@
         },
         {
           "date": "2024-04-30",
-          "close": 3497.25
+          "close": 3497.24
         },
         {
           "date": "2024-05-02",
-          "close": 3536.28
+          "close": 3536.29
         },
         {
           "date": "2024-05-03",
@@ -7558,7 +7548,7 @@
         },
         {
           "date": "2024-07-22",
-          "close": 3962.15
+          "close": 3962.14
         },
         {
           "date": "2024-07-23",
@@ -7602,7 +7592,7 @@
         },
         {
           "date": "2024-08-06",
-          "close": 3854.81
+          "close": 3854.8
         },
         {
           "date": "2024-08-07",
@@ -7746,7 +7736,7 @@
         },
         {
           "date": "2024-09-26",
-          "close": 3966.9
+          "close": 3966.91
         },
         {
           "date": "2024-09-27",
@@ -7770,7 +7760,7 @@
         },
         {
           "date": "2024-10-07",
-          "close": 3948.75
+          "close": 3948.74
         },
         {
           "date": "2024-10-08",
@@ -7914,11 +7904,11 @@
         },
         {
           "date": "2024-11-28",
-          "close": 3932.49
+          "close": 3932.48
         },
         {
           "date": "2024-11-29",
-          "close": 3956.52
+          "close": 3956.53
         },
         {
           "date": "2024-12-02",
@@ -7946,7 +7936,7 @@
         },
         {
           "date": "2024-12-10",
-          "close": 4106.32
+          "close": 4106.33
         },
         {
           "date": "2024-12-11",
@@ -8114,7 +8104,7 @@
         },
         {
           "date": "2025-02-06",
-          "close": 3851.87
+          "close": 3851.86
         },
         {
           "date": "2025-02-07",
@@ -8190,7 +8180,7 @@
         },
         {
           "date": "2025-03-06",
-          "close": 3397.92
+          "close": 3397.93
         },
         {
           "date": "2025-03-07",
@@ -8258,7 +8248,7 @@
         },
         {
           "date": "2025-04-02",
-          "close": 3343.53
+          "close": 3343.54
         },
         {
           "date": "2025-04-03",
@@ -8310,7 +8300,7 @@
         },
         {
           "date": "2025-04-24",
-          "close": 3209.23
+          "close": 3209.24
         },
         {
           "date": "2025-04-25",
@@ -8334,7 +8324,7 @@
         },
         {
           "date": "2025-05-05",
-          "close": 3258.96
+          "close": 3258.95
         },
         {
           "date": "2025-05-06",
@@ -8342,7 +8332,7 @@
         },
         {
           "date": "2025-05-07",
-          "close": 3250.28
+          "close": 3250.27
         },
         {
           "date": "2025-05-08",
@@ -8838,7 +8828,7 @@
         },
         {
           "date": "2025-11-03",
-          "close": 2891.99
+          "close": 2891.98
         },
         {
           "date": "2025-11-04",
@@ -8934,7 +8924,7 @@
         },
         {
           "date": "2025-12-08",
-          "close": 3102.6
+          "close": 3102.59
         },
         {
           "date": "2025-12-09",
@@ -9142,7 +9132,7 @@
         },
         {
           "date": "2026-02-20",
-          "close": 2621.87
+          "close": 2621.88
         },
         {
           "date": "2026-02-23",
@@ -9358,7 +9348,7 @@
         },
         {
           "date": "2026-05-15",
-          "close": 2209.78
+          "close": 2209.79
         },
         {
           "date": "2026-05-18",
@@ -9911,29 +9901,33 @@
         {
           "date": "2026-12-04",
           "close": 2546.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2664.6
         }
       ],
-      "pattern_dates": []
+      "pattern_dates": [
+        "2026-12-07"
+      ]
     },
     {
       "ticker": "INFY.NS",
       "sentiment": "neutral",
-      "confidence": 0.9,
+      "confidence": 0.91,
       "top_signals": [
-        "Chart Pattern: ascending triangle"
+        "Price is above upper Bollinger Bands",
+        "Chart Pattern: ascending triangle",
+        "News Sentiment is bullish (conf: 0.58)"
       ],
       "news": [
         {
-          "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Do you own any?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-          "inference": "Mixed financial results are likely to keep INFY consolidating within a range as investors assess the full numbers."
+          "title": "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
+          "url": "https://www.livemint.com/market/stock-market-news/infosys-adrs-jump-over-4-after-ai-led-technology-deal-with-titan-what-does-the-partnership-mean-for-the-it-major-11796739778758.html",
+          "inference": "New corporate agreements or expansion moves could enhance INFY's market positioning and drive short-term upside."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-07",
-          "close": 1470.33
-        },
         {
           "date": "2021-12-08",
           "close": 1506.15
@@ -10668,7 +10662,7 @@
         },
         {
           "date": "2022-09-02",
-          "close": 1261.36
+          "close": 1261.37
         },
         {
           "date": "2022-09-05",
@@ -11252,7 +11246,7 @@
         },
         {
           "date": "2023-04-05",
-          "close": 1249.31
+          "close": 1249.3
         },
         {
           "date": "2023-04-06",
@@ -11936,7 +11930,7 @@
         },
         {
           "date": "2023-12-14",
-          "close": 1352.66
+          "close": 1352.67
         },
         {
           "date": "2023-12-15",
@@ -12956,7 +12950,7 @@
         },
         {
           "date": "2024-12-30",
-          "close": 1771.43
+          "close": 1771.42
         },
         {
           "date": "2024-12-31",
@@ -14869,30 +14863,46 @@
         {
           "date": "2026-12-04",
           "close": 1171.3
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1221.9
         }
       ],
       "pattern_dates": [
         "2026-10-23",
         "2026-11-06",
         "2026-11-30",
-        "2026-10-23",
         "2026-11-04",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-02"
       ]
     },
     {
       "ticker": "HDFCBANK.NS",
-      "sentiment": "neutral",
-      "confidence": 1.0,
+      "sentiment": "bearish",
+      "confidence": 0.27,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bearish (conf: 0.82)"
       ],
-      "news": [],
-      "history": [
+      "news": [
         {
-          "date": "2021-12-07",
-          "close": 713.87
+          "title": "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
+          "url": "https://www.livemint.com/market/stock-market-news/rbi-cuts-offshore-short-dollar-bets-by-up-to-20-billion-as-rupee-rebounds-3-in-november-11796727050701.html",
+          "inference": "Regulatory concerns or legal uncertainties are likely to create near-term resistance and downside risk for HDFCBANK."
         },
+        {
+          "title": "Karur Vysya Bank among 3 stocks that closed above VWAP",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/karur-vysya-bank-among-3-stocks-that-closed-above-vwap/slideshow/136547468.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
+        },
+        {
+          "title": "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
+          "url": "https://www.livemint.com/market/stock-market-news/this-beaten-down-stock-under-rs-50-bags-orders-from-hdfc-bank-kanakia-should-investors-take-note-11796733723288.html",
+          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on HDFCBANK."
+        }
+      ],
+      "history": [
         {
           "date": "2021-12-08",
           "close": 727.02
@@ -15987,7 +15997,7 @@
         },
         {
           "date": "2023-01-11",
-          "close": 753.04
+          "close": 753.03
         },
         {
           "date": "2023-01-12",
@@ -17303,7 +17313,7 @@
         },
         {
           "date": "2024-05-17",
-          "close": 710.54
+          "close": 710.53
         },
         {
           "date": "2024-05-21",
@@ -19828,23 +19838,39 @@
         {
           "date": "2026-12-04",
           "close": 862.1
+        },
+        {
+          "date": "2026-12-07",
+          "close": 869.0
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "ICICIBANK.NS",
-      "sentiment": "neutral",
-      "confidence": 1.0,
+      "sentiment": "bearish",
+      "confidence": 0.27,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bearish (conf: 0.82)"
       ],
-      "news": [],
-      "history": [
+      "news": [
         {
-          "date": "2021-12-07",
-          "close": 706.67
+          "title": "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
+          "url": "https://www.livemint.com/market/stock-market-news/rbi-cuts-offshore-short-dollar-bets-by-up-to-20-billion-as-rupee-rebounds-3-in-november-11796727050701.html",
+          "inference": "Regulatory concerns or legal uncertainties are likely to create near-term resistance and downside risk for ICICIBANK."
         },
+        {
+          "title": "Karur Vysya Bank among 3 stocks that closed above VWAP",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/karur-vysya-bank-among-3-stocks-that-closed-above-vwap/slideshow/136547468.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
+        },
+        {
+          "title": "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
+          "url": "https://www.livemint.com/market/stock-market-news/this-beaten-down-stock-under-rs-50-bags-orders-from-hdfc-bank-kanakia-should-investors-take-note-11796733723288.html",
+          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on ICICIBANK."
+        }
+      ],
+      "history": [
         {
           "date": "2021-12-08",
           "close": 724.7
@@ -21555,7 +21581,7 @@
         },
         {
           "date": "2023-08-28",
-          "close": 946.91
+          "close": 946.92
         },
         {
           "date": "2023-08-29",
@@ -21591,7 +21617,7 @@
         },
         {
           "date": "2023-09-08",
-          "close": 946.91
+          "close": 946.92
         },
         {
           "date": "2023-09-11",
@@ -22039,7 +22065,7 @@
         },
         {
           "date": "2024-02-23",
-          "close": 1035.45
+          "close": 1035.46
         },
         {
           "date": "2024-02-26",
@@ -22171,7 +22197,7 @@
         },
         {
           "date": "2024-04-16",
-          "close": 1041.07
+          "close": 1041.06
         },
         {
           "date": "2024-04-18",
@@ -22331,7 +22357,7 @@
         },
         {
           "date": "2024-06-14",
-          "close": 1078.73
+          "close": 1078.72
         },
         {
           "date": "2024-06-18",
@@ -22855,7 +22881,7 @@
         },
         {
           "date": "2024-12-24",
-          "close": 1276.55
+          "close": 1276.56
         },
         {
           "date": "2024-12-26",
@@ -23195,7 +23221,7 @@
         },
         {
           "date": "2025-04-30",
-          "close": 1404.23
+          "close": 1404.24
         },
         {
           "date": "2025-05-02",
@@ -24780,6 +24806,10 @@
         {
           "date": "2026-12-04",
           "close": 1663.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1652.2
         }
       ],
       "pattern_dates": []
@@ -24793,10 +24823,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-07",
-          "close": 674.54
-        },
         {
           "date": "2021-12-08",
           "close": 690.27
@@ -25163,7 +25189,7 @@
         },
         {
           "date": "2022-04-21",
-          "close": 710.15
+          "close": 710.16
         },
         {
           "date": "2022-04-22",
@@ -27207,7 +27233,7 @@
         },
         {
           "date": "2024-05-17",
-          "close": 1309.44
+          "close": 1309.43
         },
         {
           "date": "2024-05-21",
@@ -29732,23 +29758,39 @@
         {
           "date": "2026-12-04",
           "close": 2049.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2055.0
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "SBIN.NS",
-      "sentiment": "neutral",
-      "confidence": 1.0,
+      "sentiment": "bearish",
+      "confidence": 0.27,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bearish (conf: 0.82)"
       ],
-      "news": [],
-      "history": [
+      "news": [
         {
-          "date": "2021-12-07",
-          "close": 436.06
+          "title": "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
+          "url": "https://www.livemint.com/market/stock-market-news/rbi-cuts-offshore-short-dollar-bets-by-up-to-20-billion-as-rupee-rebounds-3-in-november-11796727050701.html",
+          "inference": "Regulatory concerns or legal uncertainties are likely to create near-term resistance and downside risk for SBIN."
         },
+        {
+          "title": "Karur Vysya Bank among 3 stocks that closed above VWAP",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/karur-vysya-bank-among-3-stocks-that-closed-above-vwap/slideshow/136547468.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
+        },
+        {
+          "title": "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
+          "url": "https://www.livemint.com/market/stock-market-news/this-beaten-down-stock-under-rs-50-bags-orders-from-hdfc-bank-kanakia-should-investors-take-note-11796733723288.html",
+          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on SBIN."
+        }
+      ],
+      "history": [
         {
           "date": "2021-12-08",
           "close": 449.64
@@ -30031,7 +30073,7 @@
         },
         {
           "date": "2022-03-21",
-          "close": 448.78
+          "close": 448.77
         },
         {
           "date": "2022-03-22",
@@ -30523,7 +30565,7 @@
         },
         {
           "date": "2022-09-16",
-          "close": 521.92
+          "close": 521.93
         },
         {
           "date": "2022-09-19",
@@ -31115,7 +31157,7 @@
         },
         {
           "date": "2023-04-25",
-          "close": 521.92
+          "close": 521.93
         },
         {
           "date": "2023-04-26",
@@ -31499,7 +31541,7 @@
         },
         {
           "date": "2023-09-11",
-          "close": 560.39
+          "close": 560.38
         },
         {
           "date": "2023-09-12",
@@ -31951,7 +31993,7 @@
         },
         {
           "date": "2024-02-27",
-          "close": 710.16
+          "close": 710.17
         },
         {
           "date": "2024-02-28",
@@ -32087,7 +32129,7 @@
         },
         {
           "date": "2024-04-22",
-          "close": 725.55
+          "close": 725.56
         },
         {
           "date": "2024-04-23",
@@ -34684,6 +34726,10 @@
         {
           "date": "2026-12-04",
           "close": 1126.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1129.8
         }
       ],
       "pattern_dates": []
@@ -34697,10 +34743,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-07",
-          "close": 173.74
-        },
         {
           "date": "2021-12-08",
           "close": 177.12
@@ -39636,6 +39678,10 @@
         {
           "date": "2026-12-04",
           "close": 302.15
+        },
+        {
+          "date": "2026-12-07",
+          "close": 304.5
         }
       ],
       "pattern_dates": []
@@ -39643,20 +39689,15 @@
     {
       "ticker": "HINDUNILVR.NS",
       "sentiment": "neutral",
-      "confidence": 0.91,
+      "confidence": 0.98,
       "top_signals": [
-        "RSI is bearish (72.0)",
-        "Chart Pattern: breakout resistance"
+        "RSI is bearish (73.5)"
       ],
       "news": [],
       "history": [
         {
-          "date": "2021-12-07",
-          "close": 2121.71
-        },
-        {
           "date": "2021-12-08",
-          "close": 2139.07
+          "close": 2139.08
         },
         {
           "date": "2021-12-09",
@@ -40008,7 +40049,7 @@
         },
         {
           "date": "2022-04-18",
-          "close": 1990.15
+          "close": 1990.16
         },
         {
           "date": "2022-04-19",
@@ -40452,7 +40493,7 @@
         },
         {
           "date": "2022-09-26",
-          "close": 2452.95
+          "close": 2452.94
         },
         {
           "date": "2022-09-27",
@@ -40736,7 +40777,7 @@
         },
         {
           "date": "2023-01-06",
-          "close": 2391.34
+          "close": 2391.35
         },
         {
           "date": "2023-01-09",
@@ -41012,7 +41053,7 @@
         },
         {
           "date": "2023-04-21",
-          "close": 2318.49
+          "close": 2318.48
         },
         {
           "date": "2023-04-24",
@@ -41360,7 +41401,7 @@
         },
         {
           "date": "2023-08-25",
-          "close": 2398.8
+          "close": 2398.81
         },
         {
           "date": "2023-08-28",
@@ -41464,7 +41505,7 @@
         },
         {
           "date": "2023-10-04",
-          "close": 2346.69
+          "close": 2346.68
         },
         {
           "date": "2023-10-05",
@@ -42660,7 +42701,7 @@
         },
         {
           "date": "2024-12-23",
-          "close": 2252.03
+          "close": 2252.02
         },
         {
           "date": "2024-12-24",
@@ -43072,7 +43113,7 @@
         },
         {
           "date": "2025-05-26",
-          "close": 2305.17
+          "close": 2305.18
         },
         {
           "date": "2025-05-27",
@@ -43400,7 +43441,7 @@
         },
         {
           "date": "2025-09-19",
-          "close": 2490.44
+          "close": 2490.45
         },
         {
           "date": "2025-09-22",
@@ -44589,57 +44630,59 @@
         {
           "date": "2026-12-04",
           "close": 2207.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2227.9
         }
       ],
-      "pattern_dates": [
-        "2026-12-04"
-      ]
+      "pattern_dates": []
     }
   ],
   "top_gainers": [
     {
       "ticker": "TCS.NS",
-      "change": "+1.84%"
-    },
-    {
-      "ticker": "HINDUNILVR.NS",
-      "change": "+1.83%"
+      "change": "+4.66%"
     },
     {
       "ticker": "INFY.NS",
-      "change": "+1.69%"
+      "change": "+4.32%"
     },
     {
-      "ticker": "ICICIBANK.NS",
-      "change": "+1.22%"
+      "ticker": "HINDUNILVR.NS",
+      "change": "+0.95%"
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "change": "+0.80%"
     },
     {
       "ticker": "ITC.NS",
-      "change": "+1.05%"
+      "change": "+0.78%"
     }
   ],
   "top_losers": [
     {
-      "ticker": "BHARTIARTL.NS",
-      "change": "-0.24%"
-    },
-    {
-      "ticker": "HDFCBANK.NS",
-      "change": "+0.01%"
+      "ticker": "ICICIBANK.NS",
+      "change": "-0.65%"
     },
     {
       "ticker": "RELIANCE.NS",
-      "change": "+0.44%"
+      "change": "-0.19%"
     },
     {
       "ticker": "SBIN.NS",
-      "change": "+0.98%"
+      "change": "+0.26%"
+    },
+    {
+      "ticker": "BHARTIARTL.NS",
+      "change": "+0.29%"
     },
     {
       "ticker": "ITC.NS",
-      "change": "+1.05%"
+      "change": "+0.78%"
     }
   ],
-  "accuracy_note": "No previous trading day predictions evaluated yet.",
-  "market_close_summary": "The Indian equity market consolidated flat today, with the benchmark Nifty 50 closing at 25,698.90 (+0.20%). Stock movements within our watchlist were led by **TCS** which climbed **+1.84%**, while **BHARTIARTL** witnessed profit booking, shedding **-0.24%**. \n\n### \ud83d\udcf0 Corporate News & Deals Flow:\n- \ud83d\udfe2 **Supportive flows:** Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%\n\n### \ud83d\udcca Technical Breakouts & Chart Movements:\n- \ud83d\udcc9 **Bearish breakdowns:** INFY (Chart Pattern: ascending triangle), HINDUNILVR (Chart Pattern: breakout resistance)\n"
+  "accuracy_note": "Yesterday's morning call accuracy was 39.3% based on 28 tracked signals.",
+  "market_close_summary": "The Indian equity market surged upward today, with the benchmark Nifty 50 closing at 25,921.20 (+0.87%). Stock movements within our watchlist were led by **TCS** which climbed **+4.66%**, while **ICICIBANK** witnessed profit booking, shedding **-0.65%**. \n\n### \ud83d\udcf0 Corporate News & Deals Flow:\n- \ud83d\udd34 **Macro pressures:** RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November\n- \ud83d\udd34 **Earnings/Corporate actions:** Karur Vysya Bank among 3 stocks that closed above VWAP\n\n### \ud83d\udcca Technical Breakouts & Chart Movements:\n- \ud83d\udcc9 **Bearish breakdowns:** TCS (Chart Pattern: breakout resistance), INFY (Chart Pattern: ascending triangle)\n"
 }
