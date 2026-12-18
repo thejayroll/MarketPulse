@@ -1,16 +1,17 @@
 {
-  "timestamp": "2026-12-17T09:01:25",
+  "timestamp": "2026-12-18T08:58:59",
   "market_wide_sentiment": {
-    "label": "neutral",
-    "confidence": 1.0
+    "label": "bullish",
+    "confidence": 0.8
   },
   "watchlist": [
     {
       "ticker": "RELIANCE.NS",
-      "sentiment": "neutral",
-      "confidence": 1.0,
+      "sentiment": "bearish",
+      "confidence": 0.48,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "MACD bearish cross",
+        "News Sentiment is bearish (conf: 0.85)"
       ],
       "news": [
         {
@@ -19,16 +20,12 @@
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for RELIANCE."
         },
         {
-          "title": "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for RELIANCE."
+          "title": "IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next?",
+          "url": "https://www.livemint.com/market/stock-market-news/indigo-share-price-falls-over-4-as-crude-oil-tops-89-amid-gautam-adani-rahul-gangwal-airline-talks-whats-next-11797568904390.html",
+          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on RELIANCE."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 1060.03
-        },
         {
           "date": "2021-12-20",
           "close": 1031.45
@@ -923,7 +920,7 @@
         },
         {
           "date": "2022-11-14",
-          "close": 1190.09
+          "close": 1190.08
         },
         {
           "date": "2022-11-15",
@@ -1751,7 +1748,7 @@
         },
         {
           "date": "2023-09-12",
-          "close": 1204.89
+          "close": 1204.9
         },
         {
           "date": "2023-09-13",
@@ -1867,7 +1864,7 @@
         },
         {
           "date": "2023-10-26",
-          "close": 1099.98
+          "close": 1099.99
         },
         {
           "date": "2023-10-27",
@@ -3539,7 +3536,7 @@
         },
         {
           "date": "2025-07-08",
-          "close": 1524.43
+          "close": 1524.44
         },
         {
           "date": "2025-07-09",
@@ -4967,24 +4964,23 @@
         },
         {
           "date": "2026-12-17",
-          "close": 1240.4
+          "close": 1244.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 1254.8
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "TCS.NS",
-      "sentiment": "neutral",
-      "confidence": 1.0,
+      "sentiment": "bullish",
+      "confidence": 0.23,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bullish (conf: 0.83)"
       ],
       "news": [
-        {
-          "title": "Stock Market Live Updates: Sensex trades flat, Nifty below 25,650; tech stocks dip",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
-          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on TCS."
-        },
         {
           "title": "India tech stocks\u2019 lead over Asian peers faces Accenture earnings test",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
@@ -4997,10 +4993,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 3103.2
-        },
         {
           "date": "2021-12-20",
           "close": 3079.43
@@ -5143,7 +5135,7 @@
         },
         {
           "date": "2022-02-08",
-          "close": 3246.64
+          "close": 3246.63
         },
         {
           "date": "2022-02-09",
@@ -5151,7 +5143,7 @@
         },
         {
           "date": "2022-02-10",
-          "close": 3269.97
+          "close": 3269.96
         },
         {
           "date": "2022-02-11",
@@ -5291,7 +5283,7 @@
         },
         {
           "date": "2022-04-04",
-          "close": 3269.97
+          "close": 3269.96
         },
         {
           "date": "2022-04-05",
@@ -5455,7 +5447,7 @@
         },
         {
           "date": "2022-06-03",
-          "close": 3003.69
+          "close": 3003.68
         },
         {
           "date": "2022-06-06",
@@ -5747,7 +5739,7 @@
         },
         {
           "date": "2022-09-19",
-          "close": 2651.5
+          "close": 2651.51
         },
         {
           "date": "2022-09-20",
@@ -5803,7 +5795,7 @@
         },
         {
           "date": "2022-10-10",
-          "close": 2730.08
+          "close": 2730.07
         },
         {
           "date": "2022-10-11",
@@ -6031,7 +6023,7 @@
         },
         {
           "date": "2022-12-30",
-          "close": 2858.39
+          "close": 2858.4
         },
         {
           "date": "2023-01-02",
@@ -6515,7 +6507,7 @@
         },
         {
           "date": "2023-06-28",
-          "close": 2907.81
+          "close": 2907.8
         },
         {
           "date": "2023-06-30",
@@ -6691,7 +6683,7 @@
         },
         {
           "date": "2023-08-31",
-          "close": 3043.52
+          "close": 3043.53
         },
         {
           "date": "2023-09-01",
@@ -7039,7 +7031,7 @@
         },
         {
           "date": "2024-01-09",
-          "close": 3354.19
+          "close": 3354.2
         },
         {
           "date": "2024-01-10",
@@ -7167,7 +7159,7 @@
         },
         {
           "date": "2024-02-26",
-          "close": 3662.37
+          "close": 3662.38
         },
         {
           "date": "2024-02-27",
@@ -7175,7 +7167,7 @@
         },
         {
           "date": "2024-02-28",
-          "close": 3770.29
+          "close": 3770.3
         },
         {
           "date": "2024-02-29",
@@ -7219,7 +7211,7 @@
         },
         {
           "date": "2024-03-15",
-          "close": 3862.11
+          "close": 3862.1
         },
         {
           "date": "2024-03-18",
@@ -7303,7 +7295,7 @@
         },
         {
           "date": "2024-04-19",
-          "close": 3502.32
+          "close": 3502.33
         },
         {
           "date": "2024-04-22",
@@ -7331,7 +7323,7 @@
         },
         {
           "date": "2024-04-30",
-          "close": 3497.25
+          "close": 3497.24
         },
         {
           "date": "2024-05-02",
@@ -7479,7 +7471,7 @@
         },
         {
           "date": "2024-06-25",
-          "close": 3539.08
+          "close": 3539.07
         },
         {
           "date": "2024-06-26",
@@ -7715,7 +7707,7 @@
         },
         {
           "date": "2024-09-18",
-          "close": 4016.49
+          "close": 4016.48
         },
         {
           "date": "2024-09-19",
@@ -7739,7 +7731,7 @@
         },
         {
           "date": "2024-09-26",
-          "close": 3966.9
+          "close": 3966.91
         },
         {
           "date": "2024-09-27",
@@ -7763,7 +7755,7 @@
         },
         {
           "date": "2024-10-07",
-          "close": 3948.75
+          "close": 3948.74
         },
         {
           "date": "2024-10-08",
@@ -8003,7 +7995,7 @@
         },
         {
           "date": "2025-01-02",
-          "close": 3868.42
+          "close": 3868.43
         },
         {
           "date": "2025-01-03",
@@ -8047,7 +8039,7 @@
         },
         {
           "date": "2025-01-17",
-          "close": 3891.06
+          "close": 3891.07
         },
         {
           "date": "2025-01-20",
@@ -8107,7 +8099,7 @@
         },
         {
           "date": "2025-02-06",
-          "close": 3851.87
+          "close": 3851.86
         },
         {
           "date": "2025-02-07",
@@ -8327,7 +8319,7 @@
         },
         {
           "date": "2025-05-05",
-          "close": 3258.96
+          "close": 3258.95
         },
         {
           "date": "2025-05-06",
@@ -8547,7 +8539,7 @@
         },
         {
           "date": "2025-07-21",
-          "close": 3016.29
+          "close": 3016.28
         },
         {
           "date": "2025-07-22",
@@ -9939,24 +9931,23 @@
         },
         {
           "date": "2026-12-17",
-          "close": 2492.1
+          "close": 2495.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 2508.4
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "INFY.NS",
-      "sentiment": "neutral",
-      "confidence": 1.0,
+      "sentiment": "bullish",
+      "confidence": 0.26,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bullish (conf: 0.94)"
       ],
       "news": [
-        {
-          "title": "Stock Market Live Updates: Sensex trades flat, Nifty below 25,650; tech stocks dip",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
-          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on INFY."
-        },
         {
           "title": "India tech stocks\u2019 lead over Asian peers faces Accenture earnings test",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
@@ -9969,10 +9960,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 1564.13
-        },
         {
           "date": "2021-12-20",
           "close": 1545.28
@@ -10027,7 +10014,7 @@
         },
         {
           "date": "2022-01-06",
-          "close": 1561.52
+          "close": 1561.51
         },
         {
           "date": "2022-01-07",
@@ -10043,7 +10030,7 @@
         },
         {
           "date": "2022-01-12",
-          "close": 1612.76
+          "close": 1612.75
         },
         {
           "date": "2022-01-13",
@@ -10095,7 +10082,7 @@
         },
         {
           "date": "2022-02-01",
-          "close": 1522.21
+          "close": 1522.22
         },
         {
           "date": "2022-02-02",
@@ -10851,7 +10838,7 @@
         },
         {
           "date": "2022-11-07",
-          "close": 1322.93
+          "close": 1322.94
         },
         {
           "date": "2022-11-09",
@@ -11183,7 +11170,7 @@
         },
         {
           "date": "2023-03-06",
-          "close": 1322.93
+          "close": 1322.94
         },
         {
           "date": "2023-03-08",
@@ -11355,7 +11342,7 @@
         },
         {
           "date": "2023-05-12",
-          "close": 1092.79
+          "close": 1092.78
         },
         {
           "date": "2023-05-15",
@@ -11399,7 +11386,7 @@
         },
         {
           "date": "2023-05-29",
-          "close": 1153.51
+          "close": 1153.52
         },
         {
           "date": "2023-05-30",
@@ -11619,7 +11606,7 @@
         },
         {
           "date": "2023-08-16",
-          "close": 1261.61
+          "close": 1261.6
         },
         {
           "date": "2023-08-17",
@@ -12963,7 +12950,7 @@
         },
         {
           "date": "2024-12-30",
-          "close": 1771.42
+          "close": 1771.43
         },
         {
           "date": "2024-12-31",
@@ -13307,7 +13294,7 @@
         },
         {
           "date": "2025-05-07",
-          "close": 1401.81
+          "close": 1401.8
         },
         {
           "date": "2025-05-08",
@@ -14911,7 +14898,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 1100.4
+          "close": 1095.2
+        },
+        {
+          "date": "2026-12-18",
+          "close": 1103.3
         }
       ],
       "pattern_dates": []
@@ -14919,9 +14910,10 @@
     {
       "ticker": "HDFCBANK.NS",
       "sentiment": "bullish",
-      "confidence": 0.24,
+      "confidence": 0.38,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.86)"
+        "Chart Pattern: double bottom",
+        "News Sentiment is bullish (conf: 0.88)"
       ],
       "news": [
         {
@@ -14930,21 +14922,17 @@
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
         },
         {
-          "title": "Buy HDFC Life Insurance Company; target of Rs 739: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-hdfc-life-insurance-company-targetrs-739-icici-securities_17531391.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
+          "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
+          "url": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for HDFCBANK."
         },
         {
-          "title": "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
-          "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-airtel-eternal-groww-adani-energy-and-more-jefferies-reveals-top-10-stock-picks-for-2027-check-full-list-11797486230319.html",
+          "title": "Buy HDFC Life Insurance Company; target of Rs 739: ICICI Securities",
+          "url": "https://www.moneycontrol.com/news/recommendations/buy-hdfc-life-insurance-company-targetrs-739-icici-securities_17531391.html",
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 689.24
-        },
         {
           "date": "2021-12-20",
           "close": 667.06
@@ -16007,7 +15995,7 @@
         },
         {
           "date": "2023-01-11",
-          "close": 753.04
+          "close": 753.03
         },
         {
           "date": "2023-01-12",
@@ -19883,17 +19871,24 @@
         },
         {
           "date": "2026-12-17",
-          "close": 875.75
+          "close": 877.5
+        },
+        {
+          "date": "2026-12-18",
+          "close": 880.4
         }
       ],
-      "pattern_dates": []
+      "pattern_dates": [
+        "2026-12-04",
+        "2026-12-11"
+      ]
     },
     {
       "ticker": "ICICIBANK.NS",
-      "sentiment": "neutral",
-      "confidence": 0.88,
+      "sentiment": "bullish",
+      "confidence": 0.24,
       "top_signals": [
-        "Chart Pattern: ascending triangle"
+        "News Sentiment is bullish (conf: 0.86)"
       ],
       "news": [
         {
@@ -19907,16 +19902,12 @@
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
         },
         {
-          "title": "Buy HDFC Life Insurance Company; target of Rs 739: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-hdfc-life-insurance-company-targetrs-739-icici-securities_17531391.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
+          "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
+          "url": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for ICICIBANK."
         }
       ],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 700.56
-        },
         {
           "date": "2021-12-20",
           "close": 682.91
@@ -20799,7 +20790,7 @@
         },
         {
           "date": "2022-11-09",
-          "close": 881.08
+          "close": 881.07
         },
         {
           "date": "2022-11-10",
@@ -21595,7 +21586,7 @@
         },
         {
           "date": "2023-08-28",
-          "close": 946.92
+          "close": 946.91
         },
         {
           "date": "2023-08-29",
@@ -21631,7 +21622,7 @@
         },
         {
           "date": "2023-09-08",
-          "close": 946.92
+          "close": 946.91
         },
         {
           "date": "2023-09-11",
@@ -22211,7 +22202,7 @@
         },
         {
           "date": "2024-04-16",
-          "close": 1041.06
+          "close": 1041.07
         },
         {
           "date": "2024-04-18",
@@ -22371,7 +22362,7 @@
         },
         {
           "date": "2024-06-14",
-          "close": 1078.72
+          "close": 1078.73
         },
         {
           "date": "2024-06-18",
@@ -24855,17 +24846,14 @@
         },
         {
           "date": "2026-12-17",
-          "close": 1655.6
+          "close": 1659.5
+        },
+        {
+          "date": "2026-12-18",
+          "close": 1648.5
         }
       ],
-      "pattern_dates": [
-        "2026-11-11",
-        "2026-11-30",
-        "2026-12-08",
-        "2026-10-28",
-        "2026-11-27",
-        "2026-12-04"
-      ]
+      "pattern_dates": []
     },
     {
       "ticker": "BHARTIARTL.NS",
@@ -24876,10 +24864,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 642.88
-        },
         {
           "date": "2021-12-20",
           "close": 635.35
@@ -25838,7 +25822,7 @@
         },
         {
           "date": "2022-12-06",
-          "close": 807.93
+          "close": 807.94
         },
         {
           "date": "2022-12-07",
@@ -27258,7 +27242,7 @@
         },
         {
           "date": "2024-05-17",
-          "close": 1309.43
+          "close": 1309.44
         },
         {
           "date": "2024-05-21",
@@ -27430,7 +27414,7 @@
         },
         {
           "date": "2024-07-22",
-          "close": 1427.24
+          "close": 1427.23
         },
         {
           "date": "2024-07-23",
@@ -28238,7 +28222,7 @@
         },
         {
           "date": "2025-05-15",
-          "close": 1828.7
+          "close": 1828.71
         },
         {
           "date": "2025-05-16",
@@ -29818,13 +29802,17 @@
         },
         {
           "date": "2026-12-17",
-          "close": 2035.7
+          "close": 2038.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 2004.6
         }
       ],
       "pattern_dates": [
-        "2026-11-16",
         "2026-11-23",
         "2026-12-08",
+        "2026-12-15",
         "2026-11-09",
         "2026-12-03",
         "2026-12-11"
@@ -29835,7 +29823,7 @@
       "sentiment": "bullish",
       "confidence": 0.24,
       "top_signals": [
-        "News Sentiment is bullish (conf: 0.86)"
+        "News Sentiment is bullish (conf: 0.87)"
       ],
       "news": [
         {
@@ -29844,9 +29832,9 @@
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
         },
         {
-          "title": "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
-          "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-airtel-eternal-groww-adani-energy-and-more-jefferies-reveals-top-10-stock-picks-for-2027-check-full-list-11797486230319.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
+          "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
+          "url": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for SBIN."
         },
         {
           "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
@@ -29855,10 +29843,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 427.92
-        },
         {
           "date": "2021-12-20",
           "close": 410.9
@@ -30601,7 +30585,7 @@
         },
         {
           "date": "2022-09-16",
-          "close": 521.93
+          "close": 521.92
         },
         {
           "date": "2022-09-19",
@@ -31193,7 +31177,7 @@
         },
         {
           "date": "2023-04-25",
-          "close": 521.93
+          "close": 521.92
         },
         {
           "date": "2023-04-26",
@@ -31257,7 +31241,7 @@
         },
         {
           "date": "2023-05-18",
-          "close": 533.45
+          "close": 533.44
         },
         {
           "date": "2023-05-19",
@@ -32165,7 +32149,7 @@
         },
         {
           "date": "2024-04-22",
-          "close": 725.55
+          "close": 725.56
         },
         {
           "date": "2024-04-23",
@@ -34797,7 +34781,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 1088.5
+          "close": 1082.8
+        },
+        {
+          "date": "2026-12-18",
+          "close": 1096.8
         }
       ],
       "pattern_dates": []
@@ -34805,16 +34793,23 @@
     {
       "ticker": "ITC.NS",
       "sentiment": "neutral",
-      "confidence": 1.0,
+      "confidence": 0.88,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "Chart Pattern: ascending triangle"
       ],
-      "news": [],
-      "history": [
+      "news": [
         {
-          "date": "2021-12-17",
-          "close": 171.61
+          "title": "ITC among 4 stocks closed above VWAP. Do you own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/itc-among-4-stocks-closed-above-vwap-do-you-own-any/slideshow/136839461.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ITC."
         },
+        {
+          "title": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
+          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ITC."
+        }
+      ],
+      "history": [
         {
           "date": "2021-12-20",
           "close": 167.24
@@ -39753,10 +39748,21 @@
         },
         {
           "date": "2026-12-17",
-          "close": 300.45
+          "close": 304.4
+        },
+        {
+          "date": "2026-12-18",
+          "close": 303.3
         }
       ],
-      "pattern_dates": []
+      "pattern_dates": [
+        "2026-11-25",
+        "2026-12-08",
+        "2026-12-14",
+        "2026-10-08",
+        "2026-10-28",
+        "2026-12-04"
+      ]
     },
     {
       "ticker": "HINDUNILVR.NS",
@@ -39767,10 +39773,6 @@
       ],
       "news": [],
       "history": [
-        {
-          "date": "2021-12-17",
-          "close": 2038.23
-        },
         {
           "date": "2021-12-20",
           "close": 2073.73
@@ -40237,7 +40239,7 @@
         },
         {
           "date": "2022-06-08",
-          "close": 2007.88
+          "close": 2007.89
         },
         {
           "date": "2022-06-09",
@@ -40537,7 +40539,7 @@
         },
         {
           "date": "2022-09-26",
-          "close": 2452.94
+          "close": 2452.95
         },
         {
           "date": "2022-09-27",
@@ -40821,7 +40823,7 @@
         },
         {
           "date": "2023-01-06",
-          "close": 2391.35
+          "close": 2391.34
         },
         {
           "date": "2023-01-09",
@@ -41021,7 +41023,7 @@
         },
         {
           "date": "2023-03-21",
-          "close": 2285.68
+          "close": 2285.67
         },
         {
           "date": "2023-03-22",
@@ -41097,7 +41099,7 @@
         },
         {
           "date": "2023-04-21",
-          "close": 2318.48
+          "close": 2318.49
         },
         {
           "date": "2023-04-24",
@@ -41277,7 +41279,7 @@
         },
         {
           "date": "2023-06-26",
-          "close": 2481.66
+          "close": 2481.67
         },
         {
           "date": "2023-06-27",
@@ -41677,7 +41679,7 @@
         },
         {
           "date": "2023-11-21",
-          "close": 2361.45
+          "close": 2361.44
         },
         {
           "date": "2023-11-22",
@@ -42553,7 +42555,7 @@
         },
         {
           "date": "2024-10-14",
-          "close": 2654.62
+          "close": 2654.61
         },
         {
           "date": "2024-10-15",
@@ -42661,7 +42663,7 @@
         },
         {
           "date": "2024-11-22",
-          "close": 2354.42
+          "close": 2354.43
         },
         {
           "date": "2024-11-25",
@@ -43157,7 +43159,7 @@
         },
         {
           "date": "2025-05-26",
-          "close": 2305.18
+          "close": 2305.17
         },
         {
           "date": "2025-05-27",
@@ -44709,7 +44711,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 2169.0
+          "close": 2167.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 2160.7
         }
       ],
       "pattern_dates": []
