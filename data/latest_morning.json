@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-24T09:37:39",
+  "timestamp": "2026-12-25T09:40:47",
   "market_wide_sentiment": {
-    "label": "neutral",
-    "confidence": 1.0
+    "label": "bullish",
+    "confidence": 0.82
   },
   "watchlist": [
     {
@@ -10,15 +10,9 @@
       "sentiment": "neutral",
       "confidence": 1.0,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "RSI is bullish (30.0)"
       ],
-      "news": [
-        {
-          "title": "Reduce Aditya Birla Fashion and Retail; target of Rs 230: Emkay Global Financial",
-          "url": "https://www.moneycontrol.com/news/recommendations/reduce-aditya-birla-fashionretail-targetrs-230-emkay-global-financial_17531571.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for RELIANCE."
-        }
-      ],
+      "news": [],
       "history": [
         {
           "date": "2021-12-24",
@@ -898,7 +892,7 @@
         },
         {
           "date": "2022-11-14",
-          "close": 1190.09
+          "close": 1190.08
         },
         {
           "date": "2022-11-15",
@@ -1546,7 +1540,7 @@
         },
         {
           "date": "2023-07-10",
-          "close": 1242.79
+          "close": 1242.8
         },
         {
           "date": "2023-07-11",
@@ -1726,7 +1720,7 @@
         },
         {
           "date": "2023-09-12",
-          "close": 1204.89
+          "close": 1204.9
         },
         {
           "date": "2023-09-13",
@@ -1842,7 +1836,7 @@
         },
         {
           "date": "2023-10-26",
-          "close": 1099.98
+          "close": 1099.99
         },
         {
           "date": "2023-10-27",
@@ -3514,7 +3508,7 @@
         },
         {
           "date": "2025-07-08",
-          "close": 1524.43
+          "close": 1524.44
         },
         {
           "date": "2025-07-09",
@@ -4962,7 +4956,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 1229.1
+          "close": 1228.8
         }
       ],
       "pattern_dates": []
@@ -4976,9 +4970,14 @@
       ],
       "news": [
         {
-          "title": "Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 amid rupee appreciation?",
-          "url": "https://www.livemint.com/market/stock-market-news/q3-results-preview-tcs-infosys-hcltech-techm-what-does-motilal-oswal-expects-in-q3-amid-rupee-appreciation-11798096168412.html",
-          "inference": "Mixed financial results are likely to keep TCS consolidating within a range as investors assess the full numbers."
+          "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for TCS."
+        },
+        {
+          "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for TCS."
         }
       ],
       "history": [
@@ -5116,7 +5115,7 @@
         },
         {
           "date": "2022-02-10",
-          "close": 3269.96
+          "close": 3269.97
         },
         {
           "date": "2022-02-11",
@@ -5256,7 +5255,7 @@
         },
         {
           "date": "2022-04-04",
-          "close": 3269.96
+          "close": 3269.97
         },
         {
           "date": "2022-04-05",
@@ -5268,7 +5267,7 @@
         },
         {
           "date": "2022-04-07",
-          "close": 3195.21
+          "close": 3195.2
         },
         {
           "date": "2022-04-08",
@@ -5396,7 +5395,7 @@
         },
         {
           "date": "2022-05-26",
-          "close": 2817.53
+          "close": 2817.54
         },
         {
           "date": "2022-05-27",
@@ -5700,7 +5699,7 @@
         },
         {
           "date": "2022-09-14",
-          "close": 2731.69
+          "close": 2731.7
         },
         {
           "date": "2022-09-15",
@@ -5768,7 +5767,7 @@
         },
         {
           "date": "2022-10-10",
-          "close": 2730.07
+          "close": 2730.08
         },
         {
           "date": "2022-10-11",
@@ -5804,7 +5803,7 @@
         },
         {
           "date": "2022-10-21",
-          "close": 2753.68
+          "close": 2753.69
         },
         {
           "date": "2022-10-24",
@@ -6316,7 +6315,7 @@
         },
         {
           "date": "2023-05-02",
-          "close": 2889.88
+          "close": 2889.89
         },
         {
           "date": "2023-05-03",
@@ -6416,7 +6415,7 @@
         },
         {
           "date": "2023-06-06",
-          "close": 2901.47
+          "close": 2901.46
         },
         {
           "date": "2023-06-07",
@@ -6480,7 +6479,7 @@
         },
         {
           "date": "2023-06-28",
-          "close": 2907.8
+          "close": 2907.81
         },
         {
           "date": "2023-06-30",
@@ -6656,7 +6655,7 @@
         },
         {
           "date": "2023-08-31",
-          "close": 3043.53
+          "close": 3043.52
         },
         {
           "date": "2023-09-01",
@@ -7004,7 +7003,7 @@
         },
         {
           "date": "2024-01-09",
-          "close": 3354.2
+          "close": 3354.19
         },
         {
           "date": "2024-01-10",
@@ -7132,7 +7131,7 @@
         },
         {
           "date": "2024-02-26",
-          "close": 3662.38
+          "close": 3662.37
         },
         {
           "date": "2024-02-27",
@@ -7268,7 +7267,7 @@
         },
         {
           "date": "2024-04-19",
-          "close": 3502.32
+          "close": 3502.33
         },
         {
           "date": "2024-04-22",
@@ -7364,7 +7363,7 @@
         },
         {
           "date": "2024-05-27",
-          "close": 3547.01
+          "close": 3547.0
         },
         {
           "date": "2024-05-28",
@@ -7444,7 +7443,7 @@
         },
         {
           "date": "2024-06-25",
-          "close": 3539.07
+          "close": 3539.08
         },
         {
           "date": "2024-06-26",
@@ -7680,7 +7679,7 @@
         },
         {
           "date": "2024-09-18",
-          "close": 4016.49
+          "close": 4016.48
         },
         {
           "date": "2024-09-19",
@@ -8012,11 +8011,11 @@
         },
         {
           "date": "2025-01-17",
-          "close": 3891.06
+          "close": 3891.07
         },
         {
           "date": "2025-01-20",
-          "close": 3847.2
+          "close": 3847.19
         },
         {
           "date": "2025-01-21",
@@ -8080,7 +8079,7 @@
         },
         {
           "date": "2025-02-10",
-          "close": 3808.65
+          "close": 3808.66
         },
         {
           "date": "2025-02-11",
@@ -8148,7 +8147,7 @@
         },
         {
           "date": "2025-03-06",
-          "close": 3397.92
+          "close": 3397.93
         },
         {
           "date": "2025-03-07",
@@ -8216,7 +8215,7 @@
         },
         {
           "date": "2025-04-02",
-          "close": 3343.53
+          "close": 3343.54
         },
         {
           "date": "2025-04-03",
@@ -8292,7 +8291,7 @@
         },
         {
           "date": "2025-05-05",
-          "close": 3258.95
+          "close": 3258.96
         },
         {
           "date": "2025-05-06",
@@ -8460,7 +8459,7 @@
         },
         {
           "date": "2025-07-02",
-          "close": 3258.41
+          "close": 3258.42
         },
         {
           "date": "2025-07-03",
@@ -8512,7 +8511,7 @@
         },
         {
           "date": "2025-07-21",
-          "close": 3016.28
+          "close": 3016.29
         },
         {
           "date": "2025-07-22",
@@ -8796,7 +8795,7 @@
         },
         {
           "date": "2025-11-03",
-          "close": 2891.98
+          "close": 2891.99
         },
         {
           "date": "2025-11-04",
@@ -9100,7 +9099,7 @@
         },
         {
           "date": "2026-02-20",
-          "close": 2621.88
+          "close": 2621.87
         },
         {
           "date": "2026-02-23",
@@ -9924,7 +9923,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 2472.0
+          "close": 2474.9
         }
       ],
       "pattern_dates": []
@@ -9938,19 +9937,14 @@
       ],
       "news": [
         {
-          "title": "Merger News: Infosys subsidiary Optimum Achieve Holdings approves amalgamation of these 3 companies | Details of firms",
-          "url": "https://www.livemint.com/market/stock-market-news/merger-news-infosys-subsidiary-optimum-achieve-holdings-approves-amalgamation-of-these-3-companies-details-of-firms-11798096560212.html",
+          "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for INFY."
         },
         {
-          "title": "Accumulate Infosys; target of Rs 1531: KR Choksey",
-          "url": "https://www.moneycontrol.com/news/recommendations/accumulate-infosys-targetrs-1531-kr-choksey_17531411.html",
+          "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for INFY."
-        },
-        {
-          "title": "Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 amid rupee appreciation?",
-          "url": "https://www.livemint.com/market/stock-market-news/q3-results-preview-tcs-infosys-hcltech-techm-what-does-motilal-oswal-expects-in-q3-amid-rupee-appreciation-11798096168412.html",
-          "inference": "Mixed financial results are likely to keep INFY consolidating within a range as investors assess the full numbers."
         }
       ],
       "history": [
@@ -11644,7 +11638,7 @@
         },
         {
           "date": "2023-09-06",
-          "close": 1314.03
+          "close": 1314.04
         },
         {
           "date": "2023-09-07",
@@ -12356,7 +12350,7 @@
         },
         {
           "date": "2024-06-03",
-          "close": 1291.93
+          "close": 1291.92
         },
         {
           "date": "2024-06-04",
@@ -12428,7 +12422,7 @@
         },
         {
           "date": "2024-06-28",
-          "close": 1439.74
+          "close": 1439.73
         },
         {
           "date": "2024-07-01",
@@ -14896,7 +14890,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 1084.0
+          "close": 1083.5
         }
       ],
       "pattern_dates": []
@@ -14904,24 +14898,24 @@
     {
       "ticker": "HDFCBANK.NS",
       "sentiment": "neutral",
-      "confidence": 1.0,
+      "confidence": 0.86,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bullish (conf: 0.79)"
       ],
       "news": [
         {
-          "title": "Buy HDFC Life Insurance Company; target of Rs 739: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-hdfc-life-insurance-company-targetrs-739-icici-securities_17531391.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
-        },
-        {
-          "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
+          "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027",
+          "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for HDFCBANK."
         },
         {
           "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
+        },
+        {
+          "title": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for HDFCBANK."
         }
       ],
@@ -17188,7 +17182,7 @@
         },
         {
           "date": "2024-04-09",
-          "close": 741.4
+          "close": 741.39
         },
         {
           "date": "2024-04-10",
@@ -17288,7 +17282,7 @@
         },
         {
           "date": "2024-05-17",
-          "close": 710.54
+          "close": 710.53
         },
         {
           "date": "2024-05-21",
@@ -19868,7 +19862,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 860.7
+          "close": 859.8
         }
       ],
       "pattern_dates": []
@@ -19876,24 +19870,24 @@
     {
       "ticker": "ICICIBANK.NS",
       "sentiment": "neutral",
-      "confidence": 1.0,
+      "confidence": 0.86,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bullish (conf: 0.79)"
       ],
       "news": [
         {
-          "title": "Sell Indus Tower; target of Rs 260: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/sell-indus-tower-targetrs-260-icici-securities_17531381.html",
+          "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027",
+          "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for ICICIBANK."
+        },
+        {
+          "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
         },
         {
-          "title": "Buy HDFC Life Insurance Company; target of Rs 739: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-hdfc-life-insurance-company-targetrs-739-icici-securities_17531391.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
-        },
-        {
-          "title": "Buy Patel Engineering; target of Rs 80: ICICI Direct",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-patel-engineering-targetrs-80-icici-direct_17531401.html",
+          "title": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ICICIBANK."
         }
       ],
@@ -22044,7 +22038,7 @@
         },
         {
           "date": "2024-02-23",
-          "close": 1035.45
+          "close": 1035.46
         },
         {
           "date": "2024-02-26",
@@ -24840,7 +24834,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 1629.4
+          "close": 1630.0
         }
       ],
       "pattern_dates": []
@@ -25173,7 +25167,7 @@
         },
         {
           "date": "2022-04-21",
-          "close": 710.15
+          "close": 710.16
         },
         {
           "date": "2022-04-22",
@@ -27217,7 +27211,7 @@
         },
         {
           "date": "2024-05-17",
-          "close": 1309.43
+          "close": 1309.44
         },
         {
           "date": "2024-05-21",
@@ -28197,7 +28191,7 @@
         },
         {
           "date": "2025-05-15",
-          "close": 1828.7
+          "close": 1828.71
         },
         {
           "date": "2025-05-16",
@@ -29797,7 +29791,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 1937.4
+          "close": 1940.0
         }
       ],
       "pattern_dates": [
@@ -29808,15 +29802,15 @@
     {
       "ticker": "SBIN.NS",
       "sentiment": "neutral",
-      "confidence": 1.0,
+      "confidence": 0.86,
       "top_signals": [
-        "No significant technical or sentiment signals."
+        "News Sentiment is bullish (conf: 0.79)"
       ],
       "news": [
         {
-          "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
+          "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027",
+          "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
+          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for SBIN."
         },
         {
           "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
@@ -29824,8 +29818,8 @@
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
         },
         {
-          "title": "Buy City Union Bank; target of Rs 170: ICICI Securities",
-          "url": "https://www.moneycontrol.com/news/recommendations/buy-city-union-bank-targetrs-170-icici-securities_17531361.html",
+          "title": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
           "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for SBIN."
         }
       ],
@@ -30556,7 +30550,7 @@
         },
         {
           "date": "2022-09-16",
-          "close": 521.92
+          "close": 521.93
         },
         {
           "date": "2022-09-19",
@@ -31148,7 +31142,7 @@
         },
         {
           "date": "2023-04-25",
-          "close": 521.92
+          "close": 521.93
         },
         {
           "date": "2023-04-26",
@@ -34772,30 +34766,19 @@
         },
         {
           "date": "2026-12-24",
-          "close": 1093.1
+          "close": 1092.0
         }
       ],
       "pattern_dates": []
     },
     {
       "ticker": "ITC.NS",
-      "sentiment": "bearish",
-      "confidence": 0.24,
+      "sentiment": "neutral",
+      "confidence": 1.0,
       "top_signals": [
-        "News Sentiment is bearish (conf: 0.90)"
+        "No significant technical or sentiment signals."
       ],
-      "news": [
-        {
-          "title": "Penny stock under  \u20b910 crashes 95% in 2026; do you own? Hint: It is a tobacco company",
-          "url": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-10-crashes-95-in-2026-do-you-own-hint-it-is-a-tobacco-company-11798103091402.html",
-          "inference": "Balanced market commentary indicates stable fundamentals, pointing to standard rangebound trading for ITC."
-        },
-        {
-          "title": "Stock Market Live Updates: Sensex slides over 750 pts, Nifty below 25,300; IT, FMCG &amp; auto stock struggle",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on ITC."
-        }
-      ],
+      "news": [],
       "history": [
         {
           "date": "2021-12-24",
@@ -39739,7 +39722,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 296.0
+          "close": 296.5
         }
       ],
       "pattern_dates": []
@@ -39751,18 +39734,7 @@
       "top_signals": [
         "No significant technical or sentiment signals."
       ],
-      "news": [
-        {
-          "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3%",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
-          "inference": "Positive sentiment surrounding this development is expected to reinforce near-term upward price pressure for HINDUNILVR."
-        },
-        {
-          "title": "Stock Market Live Updates: Sensex slides over 750 pts, Nifty below 25,300; IT, FMCG &amp; auto stock struggle",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-          "inference": "Negative developments or rising overheads are likely to damp investor enthusiasm, leading to downward pressure on HINDUNILVR."
-        }
-      ],
+      "news": [],
       "history": [
         {
           "date": "2021-12-24",
@@ -40110,7 +40082,7 @@
         },
         {
           "date": "2022-05-02",
-          "close": 2038.45
+          "close": 2038.46
         },
         {
           "date": "2022-05-04",
@@ -40514,7 +40486,7 @@
         },
         {
           "date": "2022-09-26",
-          "close": 2452.94
+          "close": 2452.95
         },
         {
           "date": "2022-09-27",
@@ -40926,7 +40898,7 @@
         },
         {
           "date": "2023-02-22",
-          "close": 2314.87
+          "close": 2314.86
         },
         {
           "date": "2023-02-23",
@@ -40998,7 +40970,7 @@
         },
         {
           "date": "2023-03-21",
-          "close": 2285.68
+          "close": 2285.67
         },
         {
           "date": "2023-03-22",
@@ -42638,7 +42610,7 @@
         },
         {
           "date": "2024-11-22",
-          "close": 2354.43
+          "close": 2354.42
         },
         {
           "date": "2024-11-25",
@@ -44706,7 +44678,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 2122.0
+          "close": 2125.0
         }
       ],
       "pattern_dates": []
